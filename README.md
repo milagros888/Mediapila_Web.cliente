@@ -58,3 +58,23 @@ El diseño del sitio fue pensado con foco en la accesibilidad y la facilidad de 
 * 🧭 **Navegación Intuitiva:** Tipografía e interactivos de gran tamaño, sin saturación visual, orientados a facilitar la navegación a personas con poca familiaridad tecnológica.
 
 ---
+
+## 📁 Estructura del Proyecto
+
+```text
+Mediapila_Web.cliente/
+├── index.html                  # Página de inicio
+├── productos.html              # Catálogo de productos
+├── contacto.html               # Página de contacto y ubicación
+├── README.md                   # Documentación del proyecto
+├── css/
+│   └── style.css               # Estilos personalizados y paleta de marca
+├── js/
+│   └── main.js                 # Lógica interactiva
+└── assets/
+    ├── docs/                   # Documentos y recursos adicionales
+    └── images/
+        ├── carrusel/           # Imágenes utilizadas en el carrusel
+        ├── logos/              # Logo principal y variantes alternativas
+        └── productos/          # Imágenes de los productos destacados
+```

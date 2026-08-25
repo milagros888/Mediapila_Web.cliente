@@ -1,0 +1,102 @@
+/********************* NAVEGACIÓN Y ENLACES *************************/
+
+/* Enlaces del menú de navegación */
+.nav-link-custom {
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link-custom:hover {
+    color: #DD6D6E !important;
+}
+
+/* Subrayado para el enlace activo */
+.active-link {
+    text-decoration: underline !important;
+    text-underline-offset: 5px;
+}
+
+/********************* CARRUSEL *************************/
+
+/* Fondo marrón personalizado del carrusel */
+.carousel-bg-brown {
+    background-color: #341C1C;
+}
+
+/* Dimensiones del carrusel */
+.carousel-img-custom {
+    height: 400px;
+    max-width: 600px;
+    width: 100%;
+}
+
+/********************* DISEÑO DE BOTONES DE MARCA *************************/
+
+/* Botón principal tono Salmón */
+.btn-custom-salmon {
+    background-color: #DD6D6E;
+    color: #000000;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-custom-salmon:hover {
+    background-color: #c95b5c;
+    color: #ffffff;
+}
+
+/* Botón secundario tono Verde Tierra */
+.btn-outline-tierra {
+    color: #848d72;
+    border: 2px solid #848d72;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-tierra:hover {
+    background-color: #848d72;
+    color: #ffffff;
+}
+
+/********************* TIPOGRAFÍA Y DECORACIÓN *************************/
+
+/* Fuente manuscrita principal */
+.fuente-google {
+    font-family: 'Bad Script', cursive;
+    color: #341C1C;
+}
+
+/* Subrayado centrado decorativo para títulos principales */
+.subrayado-centrado::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #848d72;
+    margin: 6px auto 0;
+    border-radius: 2px;
+}
+
+/********************* TARJETAS DE PRODUCTOS *************************/
+
+/* Efecto hover con elevación suave */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Altura estandarizada para imágenes de tarjetas */
+.product-card .card-img-top {
+    height: 240px;
+}
+
+/********************* SECCIÓN CONTACTO *************************/
+
+.check-captcha {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
