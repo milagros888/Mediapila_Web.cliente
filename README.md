@@ -8,7 +8,7 @@
 ## 🔗 Enlaces del Proyecto
 
 * 🌐 **Sitio Web:** `[Insertar enlace a la web]`
-* 🎨 **[Prototipo en Figma](figma.com/design/0B0VZq2aYo556GeiVe7BEd/Pastelería?node-id=0-1&t=tgFFKxZWkGzX4fgr-1)**
+* 🎨 **[Prototipo en Figma](https://www.figma.com/design/0B0VZq2aYo556GeiVe7BEd/Pasteler%C3%ADa?node-id=0-1&t=1391XV1IcWaJWXjF-1)**
 
 
 ---
