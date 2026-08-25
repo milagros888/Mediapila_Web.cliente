@@ -7,9 +7,8 @@
 
 ## 🔗 Enlaces del Proyecto
 
-* 🌐 **Sitio Web:** `[Insertar enlace a la web]`
+* 🌐 **[Sitio Web](https://panaderia-suspiro.netlify.app/)**
 * 🎨 **[Prototipo en Figma](https://www.figma.com/design/0B0VZq2aYo556GeiVe7BEd/Pasteler%C3%ADa?node-id=0-1&t=1391XV1IcWaJWXjF-1)**
-
 
 ---
 
